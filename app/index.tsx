@@ -113,6 +113,15 @@ export default function Index() {
           >
             <Text style={styles.secondaryButtonText}>Schedule a reminder</Text>
           </Pressable>
+          <Pressable
+            onPress={() => router.push("/todo")}
+            style={({ pressed }) => [
+              styles.secondaryButton,
+              pressed && styles.secondaryButtonPressed,
+            ]}
+          >
+            <Text style={styles.secondaryButtonText}>Todo (SQLite)</Text>
+          </Pressable>
         </View>
       </ScrollView>
 

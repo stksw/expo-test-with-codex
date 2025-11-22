@@ -8,6 +8,7 @@ export default function RootLayout() {
         name="notifications"
         options={{ title: "リマインダー設定" }}
       />
+      <Stack.Screen name="todo" options={{ title: "Todo (SQLite)" }} />
     </Stack>
   );
 }
